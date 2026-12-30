@@ -3,6 +3,7 @@
 I'm a Software Engineer with a strong backend focus and a passion for problem solving and competitive programming.
 
 - 💻 Software Engineer - NestJS / Angular
+- 🚀 Building Sayanly - A vehicle maintenance management platform
 - 🧠 Codeforces Expert
 - 🏆 ACPC Finalist 2025
 - 🎓 B.Sc. Computer Science - Helwan University, GPA: 3.79/4
